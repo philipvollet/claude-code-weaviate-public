@@ -1,0 +1,184 @@
+{
+  "documentation": [
+    {
+      "doc_id": "DOC-001",
+      "title": "Getting Started with Weaviate",
+      "content": "Weaviate is an open-source vector database that allows you to store data objects and vector embeddings. To get started: 1) Install the Python client: pip install weaviate-client. 2) Connect to Weaviate Cloud or run locally with Docker. 3) Create a collection with vectorizer configuration. 4) Insert data objects. 5) Query using vector search, keyword search, or hybrid search. Weaviate automatically generates embeddings using configured vectorizers.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "weaviate",
+      "tags": ["getting-started", "installation", "quickstart"]
+    },
+    {
+      "doc_id": "DOC-002",
+      "title": "Vector Search with near_text",
+      "content": "The near_text query performs semantic search using natural language. Example: collection.query.near_text(query='machine learning applications', limit=5). This converts your query to a vector and finds the most similar objects. You can add filters: near_text(query='...', filters=Filter.by_property('category').equal('tech'), limit=10). The certainty parameter (0-1) controls similarity threshold. Use distance for cosine distance instead.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "weaviate",
+      "tags": ["search", "vector-search", "near-text", "semantic-search"]
+    },
+    {
+      "doc_id": "DOC-003",
+      "title": "Hybrid Search Explained",
+      "content": "Hybrid search combines vector search with keyword (BM25) search for better results. Syntax: collection.query.hybrid(query='search term', alpha=0.5, limit=10). The alpha parameter controls the balance: 0 = pure keyword, 1 = pure vector, 0.5 = equal weight. Hybrid search is recommended when users might use specific terms that should match exactly while also wanting semantic understanding.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "weaviate",
+      "tags": ["search", "hybrid-search", "bm25", "vector-search"]
+    },
+    {
+      "doc_id": "DOC-004",
+      "title": "DSPy Signatures for Structured Output",
+      "content": "DSPy signatures define the input/output structure for LLM calls. Create a signature class: class QA(dspy.Signature): question = dspy.InputField(); answer = dspy.OutputField(). Use with ChainOfThought: agent = dspy.ChainOfThought(QA); result = agent(question='What is RAG?'). Signatures ensure consistent, typed outputs. Add descriptions to fields to guide the LLM's response format.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "dspy",
+      "tags": ["dspy", "signatures", "structured-output", "llm"]
+    },
+    {
+      "doc_id": "DOC-005",
+      "title": "Creating Collections with Schema",
+      "content": "Define collection schema with properties and vectorizer. Example: client.collections.create(name='Products', vectorizer_config=Configure.Vectorizer.text2vec_weaviate(), properties=[Property(name='name', data_type=DataType.TEXT), Property(name='price', data_type=DataType.NUMBER)]). Text2vec_weaviate uses Weaviate's built-in vectorizer. For custom embeddings, use none vectorizer and provide vectors manually.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "weaviate",
+      "tags": ["collections", "schema", "vectorizer", "properties"]
+    },
+    {
+      "doc_id": "DOC-006",
+      "title": "Building a Router Agent",
+      "content": "A router agent selects the appropriate tool based on user input. Implementation: 1) Define tools as functions with clear docstrings. 2) Create a DSPy signature with fields for response, tool selection, and tool inputs. 3) Build agent class that maintains conversation history. 4) On each turn, call the LLM to select a tool, execute it, and return results. The tool docstrings serve as descriptions for the LLM.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "claude-code-weaviate",
+      "tags": ["agents", "router", "tools", "dspy"]
+    },
+    {
+      "doc_id": "DOC-007",
+      "title": "Filtering with Where Clauses",
+      "content": "Add filters to any Weaviate query using the Filter class. Examples: Filter.by_property('status').equal('active'), Filter.by_property('price').greater_than(100), Filter.by_property('tags').contains_any(['python', 'javascript']). Combine filters: Filter.all_of([filter1, filter2]) for AND, Filter.any_of([filter1, filter2]) for OR. Filters work with vector, keyword, and hybrid search.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "weaviate",
+      "tags": ["filters", "where", "queries", "search"]
+    },
+    {
+      "doc_id": "DOC-008",
+      "title": "Memory Pattern for Agents",
+      "content": "Implement long-term memory using Weaviate as storage. Steps: 1) Create AgentMemory collection with fields: user_prompt, memory, session_id, created_at. 2) On each interaction, search for relevant memories using near_text. 3) Include retrieved memories in agent context. 4) After generating response, extract key facts and store as new memories. Use session_id to isolate memories per user.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "claude-code-weaviate",
+      "tags": ["memory", "agents", "context", "persistence"]
+    },
+    {
+      "doc_id": "DOC-009",
+      "title": "Elysia Framework Basics",
+      "content": "Elysia provides decision tree-based orchestration for agents. Setup: elysia.configure(base_model='claude-sonnet-4-5', base_provider='anthropic'). Create a tree: tree = elysia.Tree('my_agent'). Define tools with @elysia.tool decorator. Tools must be async and return strings. Run: response, metadata = tree('user query'). Elysia handles tool selection, execution, and response generation automatically.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "elysia",
+      "tags": ["elysia", "agents", "orchestration", "framework"]
+    },
+    {
+      "doc_id": "DOC-010",
+      "title": "Batch Import Data",
+      "content": "For bulk data import, use batch operations. Example: collection = client.collections.get('Products'); with collection.batch.dynamic() as batch: for item in data: batch.add_object(properties=item). Dynamic batching automatically optimizes batch size. For very large imports, use batch.rate_limit(requests_per_minute=100) to avoid overwhelming the server. Monitor with batch.failed_objects.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "weaviate",
+      "tags": ["batch", "import", "data", "bulk"]
+    },
+    {
+      "doc_id": "DOC-011",
+      "title": "Query Agent Service",
+      "content": "Weaviate's Query Agent handles natural language queries automatically. Usage: from weaviate.agents.query import QueryAgent; agent = QueryAgent(client, collections=['Products', 'Reviews']). Methods: agent.search('find laptops under $1000') returns objects; agent.ask('what are the best rated products?') returns a generated answer. The agent automatically constructs filters and selects collections.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "weaviate",
+      "tags": ["query-agent", "agents", "natural-language", "search"]
+    },
+    {
+      "doc_id": "DOC-012",
+      "title": "Hierarchical RAG Pattern",
+      "content": "Hierarchical RAG uses nested agents for complex queries. Outer agent (router) analyzes intent and delegates to inner agent (query builder). Inner agent uses Pydantic models to construct structured Weaviate queries with filters. This allows natural language queries like 'find high priority tickets from last week' to be converted into proper search + filter combinations automatically.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "claude-code-weaviate",
+      "tags": ["rag", "hierarchical", "agents", "filters"]
+    },
+    {
+      "doc_id": "DOC-013",
+      "title": "Environment Configuration",
+      "content": "Use python-dotenv for environment management. Create .env file: WEAVIATE_URL=https://your-cluster.weaviate.network, WEAVIATE_API_KEY=your-key, ANTHROPIC_API_KEY=your-key. Load in code: from dotenv import load_dotenv; load_dotenv(). Access: os.getenv('WEAVIATE_URL'). Never commit .env files to version control. Use .env.example as a template.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "general",
+      "tags": ["environment", "configuration", "dotenv", "secrets"]
+    },
+    {
+      "doc_id": "DOC-014",
+      "title": "Sequential Multi-Agent Pattern",
+      "content": "Sequential agents execute multiple tools in sequence until task completion. Implementation: 1) Define AgentResponse signature for initial response. 2) Define AgentFollowup signature for continuation decisions. 3) Create loop: while tool_needed and iterations < max: execute tool, get followup decision. 4) Set max_iterations to prevent infinite loops. Useful for multi-step tasks like 'list collections, then count objects in each'.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "claude-code-weaviate",
+      "tags": ["agents", "sequential", "multi-agent", "tools"]
+    },
+    {
+      "doc_id": "DOC-015",
+      "title": "Aggregation Queries",
+      "content": "Perform aggregations on collections. Example: result = collection.aggregate.over_all(total_count=True) returns total object count. Group by property: aggregate.over_all(group_by='category'). Calculate metrics: aggregate.over_all(return_metrics=Metrics('price').number(mean=True, maximum=True)). Combine with filters for filtered aggregations. Useful for dashboards and analytics.",
+      "language": "Python",
+      "doc_type": "API Reference",
+      "repo": "weaviate",
+      "tags": ["aggregation", "metrics", "analytics", "queries"]
+    },
+    {
+      "doc_id": "DOC-016",
+      "title": "Error Handling Best Practices",
+      "content": "Wrap Weaviate operations in try/except blocks. Common exceptions: WeaviateConnectionError for connection issues, WeaviateQueryError for invalid queries. Pattern: try: result = collection.query.hybrid(...) except WeaviateQueryError as e: logger.error(f'Query failed: {e}'). Always close client connections: client.close() or use context manager. Implement retry logic for transient failures.",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "weaviate",
+      "tags": ["errors", "exceptions", "best-practices", "reliability"]
+    },
+    {
+      "doc_id": "DOC-017",
+      "title": "Tool Design for Agents",
+      "content": "Design tools that work well with LLM agents. Guidelines: 1) Clear docstrings - these become tool descriptions. 2) Type hints for parameters. 3) Return strings (LLMs work with text). 4) Handle errors gracefully, return error messages as strings. 5) Keep tools focused - one task per tool. 6) Provide reasonable defaults. Example: def search_products(query: str, limit: int = 5) -> str: '''Search products by name or description...'''",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "claude-code-weaviate",
+      "tags": ["tools", "agents", "design", "best-practices"]
+    },
+    {
+      "doc_id": "DOC-018",
+      "title": "Connecting to Weaviate Cloud",
+      "content": "Connect to Weaviate Cloud Service (WCS) using the Python client. Example: import weaviate; from weaviate.classes.init import Auth; client = weaviate.connect_to_weaviate_cloud(cluster_url='https://your-cluster.weaviate.network', auth_credentials=Auth.api_key('your-api-key')). Test connection: client.is_ready(). Get cluster info: client.get_meta(). Always call client.close() when done.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "weaviate",
+      "tags": ["connection", "weaviate-cloud", "authentication", "setup"]
+    },
+    {
+      "doc_id": "DOC-019",
+      "title": "Naive RAG Implementation",
+      "content": "Simple RAG retrieves documents and generates answers. Steps: 1) Define retrieve_documents() function using hybrid search. 2) Create RAGResponse signature with context and question inputs, answer output. 3) On query: retrieve relevant docs, format as context string, call LLM with context + question. This basic pattern works for simple Q&A but may struggle with complex queries requiring filtering.",
+      "language": "Python",
+      "doc_type": "Tutorial",
+      "repo": "claude-code-weaviate",
+      "tags": ["rag", "retrieval", "naive-rag", "qa"]
+    },
+    {
+      "doc_id": "DOC-020",
+      "title": "Model Selection and Tiering",
+      "content": "Use different models for different tasks to optimize cost and performance. Strategy: Route simple queries to smaller/cheaper models (Claude Haiku, GPT-3.5), use larger models (Claude Opus, GPT-4) for complex reasoning. Implementation: Check query complexity with simple heuristics or a small classifier, then select model accordingly. DSPy makes model switching easy: dspy.ChainOfThought(Sig)(input=..., lm=selected_model).",
+      "language": "Python",
+      "doc_type": "Guide",
+      "repo": "claude-code-weaviate",
+      "tags": ["models", "optimization", "cost", "tiering"]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "legal_documents": [
+    {
+      "doc_id": "LEGAL-001",
+      "title": "Smith v. TechCorp - Employment Discrimination",
+      "content": "The plaintiff, Jane Smith, alleges that TechCorp engaged in discriminatory hiring practices based on gender. Evidence shows that despite having superior qualifications, the plaintiff was passed over for promotion three times in favor of male candidates with less experience. The court examined email communications revealing bias in management discussions. Ruling: In favor of plaintiff. TechCorp ordered to pay compensatory damages of $500,000 and implement mandatory diversity training.",
+      "case_type": "Employment Law",
+      "jurisdiction": "California",
+      "year": 2023,
+      "outcome": "Plaintiff Victory",
+      "key_issues": ["Gender Discrimination", "Promotion Denial", "Hostile Work Environment"]
+    },
+    {
+      "doc_id": "LEGAL-002",
+      "title": "DataSecure Inc. Terms of Service",
+      "content": "These Terms of Service govern your use of DataSecure's cloud storage platform. By using our services, you agree to: (1) Maintain accurate account information, (2) Not use services for illegal purposes, (3) Respect intellectual property rights, (4) Accept our data handling practices as outlined in our Privacy Policy. We reserve the right to terminate accounts violating these terms. Limitation of liability: DataSecure's liability shall not exceed fees paid in the preceding 12 months. Governing law: State of Delaware.",
+      "case_type": "Contract",
+      "jurisdiction": "Delaware",
+      "year": 2024,
+      "outcome": "N/A - Agreement Template",
+      "key_issues": ["Service Terms", "Liability Limitation", "User Obligations"]
+    },
+    {
+      "doc_id": "LEGAL-003",
+      "title": "Johnson Family Trust Agreement",
+      "content": "This irrevocable trust is established for the benefit of the Johnson family descendants. The trust corpus consists of real property at 123 Main St, investment portfolios valued at $2.5M, and business interests in Johnson Holdings LLC. Distributions: Income distributed quarterly to beneficiaries, principal upon reaching age 30. Trustee powers include investment discretion, property management, and tax elections. Successor trustee: First National Bank. Trust terminates upon death of last grandchild or 21 years after, per Rule Against Perpetuities.",
+      "case_type": "Estate Planning",
+      "jurisdiction": "New York",
+      "year": 2022,
+      "outcome": "N/A - Trust Document",
+      "key_issues": ["Trust Administration", "Beneficiary Rights", "Distribution Rules"]
+    },
+    {
+      "doc_id": "LEGAL-004",
+      "title": "Green Energy LLC v. City of Springfield - Zoning Appeal",
+      "content": "Green Energy LLC appeals the Planning Commission's denial of permits for a solar farm installation. The proposed 50-acre facility meets all technical requirements but was denied due to aesthetic concerns from neighboring property owners. Analysis of zoning ordinance Section 4.2 shows renewable energy installations are permitted uses in agricultural zones. The city's denial based solely on aesthetic objections without evidence of code violations is arbitrary and capricious. Ruling: Appeal granted, permits must be issued within 30 days.",
+      "case_type": "Land Use",
+      "jurisdiction": "Illinois",
+      "year": 2023,
+      "outcome": "Appellant Victory",
+      "key_issues": ["Zoning Permits", "Renewable Energy", "Administrative Law"]
+    },
+    {
+      "doc_id": "LEGAL-005",
+      "title": "Software License Agreement - Enterprise Edition",
+      "content": "This Enterprise Software License Agreement grants Licensee a non-exclusive, non-transferable right to use the Software for internal business purposes. License fees: $50,000 annually for up to 500 users. Licensee may not: reverse engineer, sublicense, or use for competing products. Support: 24/7 technical support, quarterly updates, annual version upgrades included. Term: 3 years with auto-renewal. Termination: Either party may terminate with 90 days written notice. Upon termination, Licensee must destroy all copies and certify destruction.",
+      "case_type": "Intellectual Property",
+      "jurisdiction": "Massachusetts",
+      "year": 2024,
+      "outcome": "N/A - License Agreement",
+      "key_issues": ["Software Rights", "Usage Restrictions", "Support Terms"]
+    },
+    {
+      "doc_id": "LEGAL-006",
+      "title": "Martinez v. General Hospital - Medical Malpractice",
+      "content": "Plaintiff Roberto Martinez brought suit against General Hospital following a surgical procedure that resulted in permanent nerve damage. Expert testimony established that the surgeon deviated from standard of care by failing to properly identify anatomical landmarks before incision. Hospital records show inadequate pre-operative planning. The defendant's expert could not adequately explain the surgeon's deviation from protocol. Ruling: Judgment for plaintiff in the amount of $2.3M including future medical expenses and lost earning capacity.",
+      "case_type": "Medical Malpractice",
+      "jurisdiction": "Texas",
+      "year": 2023,
+      "outcome": "Plaintiff Victory",
+      "key_issues": ["Standard of Care", "Surgical Error", "Damages Calculation"]
+    },
+    {
+      "doc_id": "LEGAL-007",
+      "title": "NDA - Mutual Confidentiality Agreement",
+      "content": "This Mutual Non-Disclosure Agreement is entered between Party A and Party B for the purpose of exploring potential business collaboration. Confidential Information includes: technical data, business plans, customer lists, financial information, and trade secrets. Obligations: Recipients must protect information using same care as their own confidential information, minimum reasonable care standard. Exclusions: publicly available information, independently developed, received from third parties. Term: 3 years from disclosure. Return/destruction required upon termination. Remedies: Injunctive relief available, prevailing party entitled to attorneys' fees.",
+      "case_type": "Contract",
+      "jurisdiction": "California",
+      "year": 2024,
+      "outcome": "N/A - Agreement Template",
+      "key_issues": ["Confidentiality", "Information Protection", "Trade Secrets"]
+    },
+    {
+      "doc_id": "LEGAL-008",
+      "title": "State v. Henderson - Criminal Fraud",
+      "content": "Defendant Mark Henderson was charged with wire fraud and money laundering in connection with a Ponzi scheme that defrauded investors of $15 million. Evidence presented included fraudulent financial statements, recorded phone calls with investors making false promises, and bank records showing comingling of funds. Defendant's claim of good faith belief in investment viability rejected based on evidence he knew returns were being paid from new investor funds. Verdict: Guilty on all counts. Sentence: 15 years federal prison, $12M restitution ordered.",
+      "case_type": "Criminal",
+      "jurisdiction": "Federal - Southern District",
+      "year": 2022,
+      "outcome": "Conviction",
+      "key_issues": ["Wire Fraud", "Ponzi Scheme", "Securities Fraud"]
+    },
+    {
+      "doc_id": "LEGAL-009",
+      "title": "Commercial Lease Agreement - Office Space",
+      "content": "Landlord leases to Tenant approximately 5,000 square feet of office space at 456 Business Park Drive, Suite 200. Base rent: $25 per square foot annually ($10,417/month), with 3% annual increases. Triple net lease: Tenant responsible for property taxes, insurance, and maintenance proportionate to leased space (15% of building). Permitted use: General office and professional services. Term: 5 years commencing March 1, 2024. Security deposit: 2 months rent. Tenant improvements: Landlord contributes $50/sf build-out allowance.",
+      "case_type": "Real Estate",
+      "jurisdiction": "Florida",
+      "year": 2024,
+      "outcome": "N/A - Lease Agreement",
+      "key_issues": ["Commercial Lease", "Triple Net", "Tenant Rights"]
+    },
+    {
+      "doc_id": "LEGAL-010",
+      "title": "In Re: Global Motors Bankruptcy",
+      "content": "Global Motors Corporation filed for Chapter 11 bankruptcy protection with $4.2 billion in debt and $1.8 billion in assets. The debtor proposes a reorganization plan including: (1) Sale of non-core assets, (2) Renegotiation of union contracts, (3) Debt-to-equity conversion for unsecured creditors at 15 cents on dollar, (4) DIP financing of $500M. Creditor committee objects to management retention bonuses. Court approved modified plan with reduced executive compensation. Emergence from bankruptcy expected within 18 months.",
+      "case_type": "Bankruptcy",
+      "jurisdiction": "Delaware",
+      "year": 2023,
+      "outcome": "Reorganization Approved",
+      "key_issues": ["Chapter 11", "Creditor Rights", "Reorganization Plan"]
+    },
+    {
+      "doc_id": "LEGAL-011",
+      "title": "Chen v. Rideshare Inc. - Independent Contractor Classification",
+      "content": "Class action lawsuit challenging Rideshare Inc.'s classification of drivers as independent contractors rather than employees. Under the ABC test applied in California (AB5), plaintiff argues drivers fail all three prongs: (A) Company controls work through app algorithms, (B) Driving is not outside company's usual business, (C) Drivers not established in independent business. Economic reality test analysis supports employee status. Court certified class of 50,000 California drivers. Case settled for $200M with agreement to provide certain benefits.",
+      "case_type": "Employment Law",
+      "jurisdiction": "California",
+      "year": 2023,
+      "outcome": "Settlement",
+      "key_issues": ["Worker Classification", "Gig Economy", "ABC Test"]
+    },
+    {
+      "doc_id": "LEGAL-012",
+      "title": "Patent License Agreement - Wireless Technology",
+      "content": "Licensor grants Licensee a worldwide, non-exclusive license to Patent Nos. 10,XXX,XXX and 10,YYY,YYY covering wireless communication protocols. Royalty: 2.5% of net sales of licensed products, minimum annual royalty of $100,000. Grant-back: Improvements developed by Licensee licensed back to Licensor on FRAND terms. Term: Life of patents. Sublicensing: Permitted with Licensor approval. Representations: Licensor warrants valid title and no knowledge of infringement. Indemnification: Licensor indemnifies against third-party patent claims.",
+      "case_type": "Intellectual Property",
+      "jurisdiction": "Delaware",
+      "year": 2024,
+      "outcome": "N/A - License Agreement",
+      "key_issues": ["Patent Rights", "Royalties", "Technology Transfer"]
+    },
+    {
+      "doc_id": "LEGAL-013",
+      "title": "Environmental Protection Agency v. ChemCo Industries",
+      "content": "EPA enforcement action against ChemCo Industries for violations of Clean Water Act at its manufacturing facility. Inspections revealed unpermitted discharge of industrial wastewater containing heavy metals exceeding limits. Evidence of falsified discharge monitoring reports. Company failed to maintain required pollution control equipment. Consent decree entered: $3.5M civil penalty, $8M for remediation and supplemental environmental projects, implementation of environmental compliance program, third-party audits for 5 years.",
+      "case_type": "Environmental",
+      "jurisdiction": "Federal - EPA",
+      "year": 2023,
+      "outcome": "Consent Decree",
+      "key_issues": ["Clean Water Act", "Industrial Pollution", "Compliance"]
+    },
+    {
+      "doc_id": "LEGAL-014",
+      "title": "Williams Divorce Decree",
+      "content": "Final Decree of Divorce dissolving the marriage of Michael and Sarah Williams after 12 years. Property division: Marital residence (value $850,000) awarded to Wife, Husband receives investment accounts ($600,000). Retirement: QDRO dividing 401(k) accounts equally. Spousal support: Husband to pay $4,000/month for 5 years. Child custody: Joint legal custody, Wife primary physical custody of two minor children. Child support: Per state guidelines, $2,500/month. Parenting time: Husband has alternating weekends and Wednesday evenings.",
+      "case_type": "Family Law",
+      "jurisdiction": "Georgia",
+      "year": 2023,
+      "outcome": "Divorce Granted",
+      "key_issues": ["Property Division", "Child Custody", "Spousal Support"]
+    },
+    {
+      "doc_id": "LEGAL-015",
+      "title": "Merger Agreement - Tech Acquisition",
+      "content": "Agreement for acquisition of TargetTech Inc. by AcquirerCorp through stock-for-stock merger. Exchange ratio: 0.85 shares of Acquirer common stock for each Target share. Transaction value: approximately $2.1 billion. Conditions: HSR Act clearance, shareholder approval (majority of outstanding shares), no material adverse change. Representations cover accuracy of financials, IP ownership, no undisclosed liabilities. Break-up fee: $75M if Target accepts superior proposal. Employee matters: Key employees to receive retention packages. Expected closing: Q3 2024.",
+      "case_type": "Corporate",
+      "jurisdiction": "Delaware",
+      "year": 2024,
+      "outcome": "N/A - Pending Transaction",
+      "key_issues": ["M&A", "Shareholder Rights", "Regulatory Approval"]
+    },
+    {
+      "doc_id": "LEGAL-016",
+      "title": "Anderson v. City Police Department - Civil Rights",
+      "content": "Section 1983 action alleging excessive force during arrest. Plaintiff James Anderson was stopped for minor traffic violation; body camera footage shows plaintiff complying with officer commands when officer deployed taser without warning. Plaintiff sustained cardiac event requiring hospitalization. Department policy requires verbal warning before taser deployment except in imminent threat situations - no such threat existed. Court denied qualified immunity finding clearly established right violated. Jury awarded $750,000 compensatory, $250,000 punitive damages.",
+      "case_type": "Civil Rights",
+      "jurisdiction": "Federal - Northern District",
+      "year": 2023,
+      "outcome": "Plaintiff Victory",
+      "key_issues": ["Excessive Force", "Section 1983", "Qualified Immunity"]
+    },
+    {
+      "doc_id": "LEGAL-017",
+      "title": "Construction Contract - Commercial Building",
+      "content": "General Contractor agrees to construct a 4-story commercial office building per approved plans and specifications. Contract sum: $12,500,000 (stipulated sum). Payment: Monthly progress payments based on schedule of values, 10% retainage. Substantial completion: 18 months from notice to proceed. Liquidated damages: $5,000/day for late completion. Change orders require written approval. Warranty: 1 year from substantial completion. Performance bond and payment bond required (100% of contract sum). Dispute resolution: Mediation, then binding arbitration.",
+      "case_type": "Construction",
+      "jurisdiction": "Arizona",
+      "year": 2024,
+      "outcome": "N/A - Contract",
+      "key_issues": ["Construction Terms", "Payment Schedule", "Warranties"]
+    },
+    {
+      "doc_id": "LEGAL-018",
+      "title": "Insurance Coverage Dispute - Business Interruption",
+      "content": "Insured restaurant seeks coverage under commercial property policy for losses during COVID-19 shutdown. Policy covers 'direct physical loss of or damage to' covered property. Insurer denied claim arguing no physical damage occurred. Court examined policy language, finding 'loss of use' may constitute covered loss depending on policy terms. Analysis of virus exclusion added in 2020 renewal - exclusion applies prospectively only. Ruling: Coverage exists for pre-renewal period losses. Insurer ordered to pay $380,000 in business interruption losses plus attorneys' fees.",
+      "case_type": "Insurance",
+      "jurisdiction": "Pennsylvania",
+      "year": 2023,
+      "outcome": "Insured Victory",
+      "key_issues": ["Business Interruption", "Policy Interpretation", "COVID-19"]
+    },
+    {
+      "doc_id": "LEGAL-019",
+      "title": "Trademark Opposition - TECHBRAND v. TEKBRAND",
+      "content": "Opposition proceeding before USPTO Trademark Trial and Appeal Board. Opposer TECHBRAND Inc. (Reg. No. 3,XXX,XXX for computer software) opposes registration of TEKBRAND for software consulting services. Analysis under likelihood of confusion factors: Marks are phonetically identical and visually similar. Services are related - software and software consulting appeal to same consumers. Opposer's mark has acquired distinctiveness through 15 years of use and $10M in advertising. Board sustains opposition, finding likelihood of confusion. Application refused.",
+      "case_type": "Intellectual Property",
+      "jurisdiction": "USPTO TTAB",
+      "year": 2023,
+      "outcome": "Opposition Sustained",
+      "key_issues": ["Trademark", "Likelihood of Confusion", "Brand Protection"]
+    },
+    {
+      "doc_id": "LEGAL-020",
+      "title": "Securities Class Action - Financial Misrepresentation",
+      "content": "Shareholders allege MegaCorp executives violated Securities Exchange Act Section 10(b) through material misstatements about product safety. Complaint details: (1) CEO statements to analysts claiming 'rigorous safety testing' when internal docs show testing was incomplete, (2) Stock dropped 45% when safety issues revealed, (3) Executives sold $20M in stock before disclosure. Motion to dismiss denied - plaintiff adequately pled scienter through executive stock sales and contradictory internal communications. Class certified for shareholders during 2-year period. Settlement negotiations ongoing.",
+      "case_type": "Securities",
+      "jurisdiction": "Federal - Southern District NY",
+      "year": 2023,
+      "outcome": "Class Certified",
+      "key_issues": ["Securities Fraud", "Material Misstatement", "Shareholder Rights"]
+    }
+  ]
+}

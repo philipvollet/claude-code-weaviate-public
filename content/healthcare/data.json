@@ -1,0 +1,164 @@
+{
+  "medical_faqs": [
+    {
+      "faq_id": "MED-001",
+      "question": "What are the common symptoms of the flu?",
+      "answer": "Common flu symptoms include fever (usually 100-104F), body aches, chills, fatigue, headache, cough, sore throat, and runny or stuffy nose. Symptoms typically appear 1-4 days after infection and last about a week. Seek medical attention if you experience difficulty breathing, persistent chest pain, confusion, or severe vomiting.",
+      "category": "Infectious Disease",
+      "severity": "moderate",
+      "disclaimer": "This information is for educational purposes only and not a substitute for professional medical advice."
+    },
+    {
+      "faq_id": "MED-002",
+      "question": "How much water should I drink daily?",
+      "answer": "General guidelines suggest 8 cups (64 oz) daily, but individual needs vary. Factors affecting hydration needs include activity level, climate, health conditions, and pregnancy/breastfeeding. Signs of adequate hydration include pale yellow urine and rarely feeling thirsty. Increase intake during exercise, hot weather, or illness.",
+      "category": "Nutrition",
+      "severity": "low",
+      "disclaimer": "Consult your healthcare provider for personalized hydration recommendations, especially if you have kidney or heart conditions."
+    },
+    {
+      "faq_id": "MED-003",
+      "question": "What causes high blood pressure?",
+      "answer": "High blood pressure (hypertension) can be caused by obesity, lack of physical activity, high sodium intake, excessive alcohol, stress, age, family history, and certain chronic conditions like kidney disease or diabetes. Often there's no single identifiable cause. Lifestyle changes and medication can effectively manage blood pressure.",
+      "category": "Cardiovascular",
+      "severity": "high",
+      "disclaimer": "High blood pressure requires medical management. Regular monitoring and treatment are essential to prevent complications."
+    },
+    {
+      "faq_id": "MED-004",
+      "question": "How do I know if I have a food allergy vs food intolerance?",
+      "answer": "Food allergies involve immune system reactions and can be life-threatening (anaphylaxis). Symptoms appear quickly and include hives, swelling, difficulty breathing. Food intolerances involve digestive issues without immune response - symptoms like bloating, gas, diarrhea appear gradually. Allergies require strict avoidance; intolerances may allow small amounts.",
+      "category": "Allergies",
+      "severity": "moderate",
+      "disclaimer": "If you suspect a food allergy, get tested by an allergist. Carry epinephrine if prescribed for severe allergies."
+    },
+    {
+      "faq_id": "MED-005",
+      "question": "What are the warning signs of a stroke?",
+      "answer": "Remember FAST: Face drooping (one side), Arm weakness (one arm drifts down), Speech difficulty (slurred or strange), Time to call 911 immediately. Other signs include sudden confusion, trouble seeing, severe headache, dizziness, or loss of balance. Every minute matters - prompt treatment can prevent brain damage and disability.",
+      "category": "Emergency",
+      "severity": "critical",
+      "disclaimer": "STROKE IS A MEDICAL EMERGENCY. Call 911 immediately if you observe these symptoms. Do not drive yourself to the hospital."
+    },
+    {
+      "faq_id": "MED-006",
+      "question": "How much sleep do adults need?",
+      "answer": "Adults typically need 7-9 hours of sleep per night. Quality matters as much as quantity - aim for consistent sleep/wake times, a dark cool room, and limiting screens before bed. Chronic sleep deprivation increases risks of obesity, heart disease, diabetes, and mental health issues. Some people function well on slightly less or need slightly more.",
+      "category": "Sleep",
+      "severity": "low",
+      "disclaimer": "If you have persistent sleep problems despite good sleep hygiene, consult a healthcare provider to rule out sleep disorders."
+    },
+    {
+      "faq_id": "MED-007",
+      "question": "What vaccinations do adults need?",
+      "answer": "Recommended adult vaccines include: annual flu shot, Tdap (tetanus/diphtheria/pertussis) booster every 10 years, shingles vaccine (age 50+), pneumonia vaccines (age 65+ or with risk factors), COVID-19 and boosters as recommended. Additional vaccines may be needed based on travel, occupation, health conditions, or pregnancy.",
+      "category": "Preventive Care",
+      "severity": "low",
+      "disclaimer": "Vaccine recommendations change. Discuss your vaccination needs with your healthcare provider based on your specific situation."
+    },
+    {
+      "faq_id": "MED-008",
+      "question": "When should I see a doctor for a headache?",
+      "answer": "Seek immediate care for: sudden severe headache ('worst headache of my life'), headache with fever/stiff neck/rash, headache after head injury, headache with confusion/vision changes/weakness. Schedule a doctor visit for: headaches that worsen over time, more than 15 headache days per month, headaches that don't respond to OTC medications, or new headache patterns.",
+      "category": "Neurology",
+      "severity": "moderate",
+      "disclaimer": "Severe or unusual headaches can indicate serious conditions. When in doubt, seek medical evaluation."
+    },
+    {
+      "faq_id": "MED-009",
+      "question": "What are the symptoms of diabetes?",
+      "answer": "Common diabetes symptoms include increased thirst and urination, unexplained weight loss, fatigue, blurred vision, slow-healing wounds, frequent infections, and tingling in hands/feet. Type 2 diabetes may develop gradually with mild symptoms. Type 1 typically presents suddenly with severe symptoms. Many people with Type 2 are diagnosed during routine testing.",
+      "category": "Endocrine",
+      "severity": "high",
+      "disclaimer": "If you experience these symptoms, get your blood sugar tested. Early diagnosis and management prevent serious complications."
+    },
+    {
+      "faq_id": "MED-010",
+      "question": "How can I lower my cholesterol naturally?",
+      "answer": "Lifestyle changes to lower cholesterol: eat more fiber (oats, beans, fruits), reduce saturated fat (red meat, full-fat dairy), eliminate trans fats, eat fatty fish twice weekly, exercise 150 minutes per week, maintain healthy weight, quit smoking. These changes can lower LDL by 10-20%. Some people still need medication to reach target levels.",
+      "category": "Cardiovascular",
+      "severity": "moderate",
+      "disclaimer": "Have your cholesterol checked regularly. Medication may be necessary even with lifestyle changes, especially with family history or heart disease."
+    },
+    {
+      "faq_id": "MED-011",
+      "question": "What causes acid reflux and how can I manage it?",
+      "answer": "Acid reflux occurs when stomach acid flows back into the esophagus. Triggers include large meals, lying down after eating, obesity, smoking, certain foods (spicy, citrus, tomato, chocolate, caffeine, alcohol). Management: eat smaller meals, avoid triggers, don't eat 3 hours before bed, elevate head of bed, maintain healthy weight. OTC antacids provide temporary relief.",
+      "category": "Digestive",
+      "severity": "low",
+      "disclaimer": "Chronic acid reflux (more than twice weekly) may indicate GERD and requires medical evaluation to prevent complications."
+    },
+    {
+      "faq_id": "MED-012",
+      "question": "What are the signs of depression?",
+      "answer": "Depression symptoms lasting 2+ weeks: persistent sad or empty mood, loss of interest in activities, changes in appetite/weight, sleep problems (too much or too little), fatigue, difficulty concentrating, feelings of worthlessness or guilt, thoughts of death or suicide. Physical symptoms may include unexplained aches. Depression is treatable with therapy, medication, or both.",
+      "category": "Mental Health",
+      "severity": "high",
+      "disclaimer": "If you or someone you know has thoughts of suicide, call 988 (Suicide & Crisis Lifeline) immediately. Depression is a medical condition that requires professional treatment."
+    },
+    {
+      "faq_id": "MED-013",
+      "question": "How do I know if I sprained or broke my ankle?",
+      "answer": "Both cause pain, swelling, and difficulty walking. Signs of a fracture: severe pain, visible deformity, inability to bear any weight, extensive bruising, numbness. Sprains typically allow some weight-bearing and have less severe symptoms. When in doubt, get an X-ray. RICE treatment (Rest, Ice, Compression, Elevation) helps both initially.",
+      "category": "Orthopedic",
+      "severity": "moderate",
+      "disclaimer": "If you cannot bear weight at all or notice deformity, seek immediate medical care. Even sprains may need professional evaluation for proper healing."
+    },
+    {
+      "faq_id": "MED-014",
+      "question": "What are the benefits of regular exercise?",
+      "answer": "Regular exercise reduces risk of heart disease, stroke, type 2 diabetes, and some cancers. It helps maintain healthy weight, strengthens bones and muscles, improves mental health and mood, increases energy, and promotes better sleep. Aim for 150 minutes moderate or 75 minutes vigorous aerobic activity weekly, plus strength training twice weekly.",
+      "category": "Preventive Care",
+      "severity": "low",
+      "disclaimer": "Consult your doctor before starting a new exercise program, especially if you have chronic conditions or haven't been active."
+    },
+    {
+      "faq_id": "MED-015",
+      "question": "When should I be concerned about a mole?",
+      "answer": "Use the ABCDE rule: Asymmetry (one half doesn't match), Border irregularity (ragged edges), Color variation (multiple colors), Diameter larger than 6mm, Evolving (changing size, shape, color). Also watch for moles that itch, bleed, or don't heal. Get annual skin checks, more often if you have many moles or skin cancer history.",
+      "category": "Dermatology",
+      "severity": "moderate",
+      "disclaimer": "Any concerning mole changes should be evaluated by a dermatologist promptly. Early detection of melanoma is critical for successful treatment."
+    },
+    {
+      "faq_id": "MED-016",
+      "question": "What should I know about antibiotic resistance?",
+      "answer": "Antibiotic resistance occurs when bacteria evolve to survive antibiotics. Prevent it by: only taking antibiotics when prescribed, completing the full course even if feeling better, never sharing antibiotics, not using leftover antibiotics. Antibiotics don't work for viral infections like colds or flu. Ask your doctor if antibiotics are truly necessary.",
+      "category": "Infectious Disease",
+      "severity": "moderate",
+      "disclaimer": "Always follow your healthcare provider's instructions for antibiotics. Report any allergic reactions or severe side effects immediately."
+    },
+    {
+      "faq_id": "MED-017",
+      "question": "How can I manage chronic back pain?",
+      "answer": "Management strategies: stay active (bed rest can worsen pain), gentle stretching and strengthening exercises, physical therapy, maintain healthy weight, practice good posture, apply heat or ice, OTC pain relievers short-term. Avoid prolonged sitting - take breaks to move. Most back pain improves within weeks. Persistent or severe pain needs medical evaluation.",
+      "category": "Orthopedic",
+      "severity": "moderate",
+      "disclaimer": "Seek immediate care for back pain with numbness, weakness, bladder/bowel problems, or following trauma. Chronic pain may need comprehensive treatment."
+    },
+    {
+      "faq_id": "MED-018",
+      "question": "What are the symptoms of anxiety disorders?",
+      "answer": "Anxiety disorder symptoms include excessive worry most days for 6+ months, restlessness, fatigue, difficulty concentrating, irritability, muscle tension, sleep problems, panic attacks (racing heart, sweating, shaking, shortness of breath). Physical symptoms can mimic heart problems. Anxiety disorders are highly treatable with therapy (especially CBT) and/or medication.",
+      "category": "Mental Health",
+      "severity": "moderate",
+      "disclaimer": "If anxiety interferes with daily life or causes physical symptoms, seek professional help. Ruling out medical causes may be recommended."
+    },
+    {
+      "faq_id": "MED-019",
+      "question": "How often should I get health screenings?",
+      "answer": "General guidelines: Blood pressure every 1-2 years (annually if elevated), cholesterol every 4-6 years (more often with risk factors), blood sugar every 3 years starting at 45, colonoscopy starting at 45 every 10 years. Women: mammogram every 1-2 years starting 40-50, Pap smear every 3 years. Men: discuss prostate screening with doctor. Frequency varies by risk factors.",
+      "category": "Preventive Care",
+      "severity": "low",
+      "disclaimer": "Screening recommendations vary by age, gender, family history, and risk factors. Discuss your personal screening schedule with your healthcare provider."
+    },
+    {
+      "faq_id": "MED-020",
+      "question": "What are the signs of a heart attack?",
+      "answer": "Classic signs: chest pain/pressure/squeezing (may spread to arm, jaw, back), shortness of breath, cold sweat, nausea, lightheadedness. Women may have less typical symptoms: unusual fatigue, nausea, back/jaw pain without chest pain. Call 911 immediately - don't drive yourself. Chew aspirin if not allergic while waiting for help.",
+      "category": "Emergency",
+      "severity": "critical",
+      "disclaimer": "HEART ATTACK IS A MEDICAL EMERGENCY. Call 911 immediately if you suspect a heart attack. Time is critical for saving heart muscle."
+    }
+  ]
+}

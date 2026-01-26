@@ -1,0 +1,24 @@
+# Claude Code with Weaviate - Python Dependencies
+
+# Core
+weaviate-client[agents]>=4.10.0
+python-dotenv>=1.0.0
+
+# Agent Frameworks
+dspy>=3.1.0
+elysia-ai>=0.2.8
+
+# LLM Providers
+anthropic>=0.40.0
+openai>=1.50.0
+google-generativeai>=0.8.0
+
+# Data Processing
+pydantic>=2.0.0
+
+# Development
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Optional: TypeScript support
+# nodejs>=18.0.0 (install separately)

@@ -1,0 +1,66 @@
+[
+  {
+    "conversation_id": "conv-001",
+    "author": "Sarah Chen",
+    "sender_type": "customer",
+    "subject": "Order not received",
+    "content": "Hi, I placed an order (#12345) last week but haven't received it yet. Can you help me track it?",
+    "timestamp": "2025-01-15T10:30:00Z"
+  },
+  {
+    "conversation_id": "conv-001",
+    "author": "Mike Support",
+    "sender_type": "agent",
+    "subject": "Re: Order not received",
+    "content": "Hi Sarah, I've checked your order and it shows it's currently in transit. The tracking number is TRK789456. It should arrive within 2-3 business days.",
+    "timestamp": "2025-01-15T11:15:00Z"
+  },
+  {
+    "conversation_id": "conv-002",
+    "author": "John Smith",
+    "sender_type": "customer",
+    "subject": "Payment failed",
+    "content": "I'm trying to checkout but my payment keeps failing. I've tried two different cards.",
+    "timestamp": "2025-01-16T14:20:00Z"
+  },
+  {
+    "conversation_id": "conv-002",
+    "author": "Lisa Agent",
+    "sender_type": "agent",
+    "subject": "Re: Payment failed",
+    "content": "Hi John, I apologize for the inconvenience. Our payment processor experienced a temporary issue. I've escalated this to our technical team. Can you try again in about 30 minutes?",
+    "timestamp": "2025-01-16T14:45:00Z"
+  },
+  {
+    "conversation_id": "conv-003",
+    "author": "Emily Davis",
+    "sender_type": "customer",
+    "subject": "Product quality issue",
+    "content": "The sweater I received has a defect in the stitching. I'd like to request a replacement.",
+    "timestamp": "2025-01-17T09:00:00Z"
+  },
+  {
+    "conversation_id": "conv-003",
+    "author": "Tom Support",
+    "sender_type": "agent",
+    "subject": "Re: Product quality issue",
+    "content": "Hi Emily, I'm sorry to hear about the quality issue. Could you please send a photo of the defect? Once received, I'll process a replacement immediately.",
+    "timestamp": "2025-01-17T09:30:00Z"
+  },
+  {
+    "conversation_id": "conv-004",
+    "author": "Robert Wilson",
+    "sender_type": "customer",
+    "subject": "Refund request",
+    "content": "I'd like to return the jacket I purchased. It doesn't fit as expected.",
+    "timestamp": "2025-01-18T16:00:00Z"
+  },
+  {
+    "conversation_id": "conv-004",
+    "author": "Anna Agent",
+    "sender_type": "agent",
+    "subject": "Re: Refund request",
+    "content": "Hi Robert, I understand. I've initiated the return process and emailed you a prepaid shipping label. Once we receive the item, your refund will be processed within 5-7 business days.",
+    "timestamp": "2025-01-18T16:20:00Z"
+  }
+]

@@ -1,0 +1,331 @@
+{
+  "tickets": [
+    {
+      "ticket_id": "TKT-001",
+      "title": "Cannot login after password reset",
+      "content": "I reset my password yesterday but now I cannot login. I've tried the new password multiple times and it says invalid credentials. I also tried resetting again but didn't receive the email.",
+      "status": "open",
+      "priority": "high",
+      "category": "Authentication",
+      "customer_id": "CUST-1234",
+      "customer_name": "Sarah Johnson",
+      "created_at": "2024-01-15T09:23:00Z"
+    },
+    {
+      "ticket_id": "TKT-002",
+      "title": "Billing charged twice this month",
+      "content": "I noticed I was charged twice for my subscription this month - once on the 1st and again on the 15th. Please refund the duplicate charge. My account email is john.smith@email.com.",
+      "status": "in_progress",
+      "priority": "high",
+      "category": "Billing",
+      "customer_id": "CUST-2345",
+      "customer_name": "John Smith",
+      "created_at": "2024-01-15T10:45:00Z"
+    },
+    {
+      "ticket_id": "TKT-003",
+      "title": "Feature request: Dark mode",
+      "content": "Would love to see a dark mode option in the app. I often work late at night and the bright interface is hard on my eyes. Many other apps have this feature now.",
+      "status": "open",
+      "priority": "low",
+      "category": "Feature Request",
+      "customer_id": "CUST-3456",
+      "customer_name": "Emily Chen",
+      "created_at": "2024-01-14T16:30:00Z"
+    },
+    {
+      "ticket_id": "TKT-004",
+      "title": "API rate limiting errors",
+      "content": "Our integration is hitting rate limits even though we're well under our plan's quota. Getting 429 errors starting around 2pm EST daily. We're on the Enterprise plan with 10k requests/hour.",
+      "status": "open",
+      "priority": "critical",
+      "category": "Technical",
+      "customer_id": "CUST-4567",
+      "customer_name": "TechCorp Inc",
+      "created_at": "2024-01-15T14:22:00Z"
+    },
+    {
+      "ticket_id": "TKT-005",
+      "title": "How to export my data?",
+      "content": "I need to export all my project data for compliance purposes. Where can I find the export function? I looked in settings but couldn't find it.",
+      "status": "resolved",
+      "priority": "medium",
+      "category": "How-To",
+      "customer_id": "CUST-5678",
+      "customer_name": "Maria Garcia",
+      "created_at": "2024-01-13T11:15:00Z"
+    },
+    {
+      "ticket_id": "TKT-006",
+      "title": "Mobile app crashes on startup",
+      "content": "The iOS app crashes immediately when I try to open it. Started happening after the latest update. iPhone 14 Pro, iOS 17.2. Already tried reinstalling.",
+      "status": "in_progress",
+      "priority": "high",
+      "category": "Bug",
+      "customer_id": "CUST-6789",
+      "customer_name": "David Wilson",
+      "created_at": "2024-01-15T08:00:00Z"
+    },
+    {
+      "ticket_id": "TKT-007",
+      "title": "Upgrade to Enterprise plan",
+      "content": "We'd like to upgrade from Pro to Enterprise. Can you tell me what additional features we'd get and if there's a discount for annual billing? Our team has 50 users.",
+      "status": "open",
+      "priority": "medium",
+      "category": "Sales",
+      "customer_id": "CUST-7890",
+      "customer_name": "Global Solutions Ltd",
+      "created_at": "2024-01-14T09:45:00Z"
+    },
+    {
+      "ticket_id": "TKT-008",
+      "title": "Webhook not firing",
+      "content": "I configured a webhook for new user signups but it's not firing. I've verified the endpoint URL is correct and accessible. The webhook shows as active in settings.",
+      "status": "open",
+      "priority": "medium",
+      "category": "Technical",
+      "customer_id": "CUST-8901",
+      "customer_name": "Alex Thompson",
+      "created_at": "2024-01-15T13:10:00Z"
+    },
+    {
+      "ticket_id": "TKT-009",
+      "title": "Cancel my subscription",
+      "content": "Please cancel my subscription effective immediately. I'm switching to a different service. Also please confirm when my data will be deleted.",
+      "status": "open",
+      "priority": "medium",
+      "category": "Account",
+      "customer_id": "CUST-9012",
+      "customer_name": "Robert Brown",
+      "created_at": "2024-01-15T15:30:00Z"
+    },
+    {
+      "ticket_id": "TKT-010",
+      "title": "SSO integration with Okta",
+      "content": "We need to set up SSO with our Okta instance. Do you support SAML 2.0? Can you provide documentation on the setup process?",
+      "status": "open",
+      "priority": "high",
+      "category": "Technical",
+      "customer_id": "CUST-0123",
+      "customer_name": "SecureBank Corp",
+      "created_at": "2024-01-14T14:20:00Z"
+    },
+    {
+      "ticket_id": "TKT-011",
+      "title": "Reports showing wrong data",
+      "content": "The monthly usage report shows 500 API calls but our logs show we made over 2000. This has been happening for the past 3 months. Need this fixed for our internal tracking.",
+      "status": "open",
+      "priority": "high",
+      "category": "Bug",
+      "customer_id": "CUST-1122",
+      "customer_name": "DataDriven Inc",
+      "created_at": "2024-01-15T11:00:00Z"
+    },
+    {
+      "ticket_id": "TKT-012",
+      "title": "Need invoice for tax purposes",
+      "content": "Can you send me invoices for all of 2023? I need them for my tax filing. My account is under lisa.wang@startup.io.",
+      "status": "resolved",
+      "priority": "low",
+      "category": "Billing",
+      "customer_id": "CUST-2233",
+      "customer_name": "Lisa Wang",
+      "created_at": "2024-01-12T10:30:00Z"
+    },
+    {
+      "ticket_id": "TKT-013",
+      "title": "Slow dashboard loading times",
+      "content": "The dashboard takes over 30 seconds to load. It used to be instant. We have about 10,000 records. This started about a week ago.",
+      "status": "in_progress",
+      "priority": "medium",
+      "category": "Performance",
+      "customer_id": "CUST-3344",
+      "customer_name": "FastGrowth Startup",
+      "created_at": "2024-01-14T16:45:00Z"
+    },
+    {
+      "ticket_id": "TKT-014",
+      "title": "Two-factor authentication setup",
+      "content": "I want to enable 2FA on my account for security. I have a YubiKey - do you support hardware security keys or only authenticator apps?",
+      "status": "resolved",
+      "priority": "low",
+      "category": "Security",
+      "customer_id": "CUST-4455",
+      "customer_name": "Michael Lee",
+      "created_at": "2024-01-13T09:00:00Z"
+    },
+    {
+      "ticket_id": "TKT-015",
+      "title": "Collaboration permissions not working",
+      "content": "I added a team member as an editor but they can only view, not edit. I've checked the permissions multiple times and it shows editor access.",
+      "status": "open",
+      "priority": "medium",
+      "category": "Bug",
+      "customer_id": "CUST-5566",
+      "customer_name": "Creative Agency Co",
+      "created_at": "2024-01-15T12:15:00Z"
+    },
+    {
+      "ticket_id": "TKT-016",
+      "title": "Need GDPR data deletion",
+      "content": "As per GDPR, I'm requesting complete deletion of all my personal data from your systems. Please confirm within 30 days as required.",
+      "status": "open",
+      "priority": "high",
+      "category": "Compliance",
+      "customer_id": "CUST-6677",
+      "customer_name": "Hans Mueller",
+      "created_at": "2024-01-15T07:30:00Z"
+    },
+    {
+      "ticket_id": "TKT-017",
+      "title": "Integration with Salesforce",
+      "content": "Do you have a native Salesforce integration? We want to sync our customer data between both platforms automatically.",
+      "status": "open",
+      "priority": "low",
+      "category": "Feature Request",
+      "customer_id": "CUST-7788",
+      "customer_name": "SalesTeam Pro",
+      "created_at": "2024-01-14T11:30:00Z"
+    },
+    {
+      "ticket_id": "TKT-018",
+      "title": "Account locked after failed attempts",
+      "content": "My account got locked after too many failed login attempts. I was typing my password wrong. Can you unlock it? Username: jennifer.adams",
+      "status": "resolved",
+      "priority": "high",
+      "category": "Authentication",
+      "customer_id": "CUST-8899",
+      "customer_name": "Jennifer Adams",
+      "created_at": "2024-01-15T06:45:00Z"
+    },
+    {
+      "ticket_id": "TKT-019",
+      "title": "Bulk import failing",
+      "content": "CSV import keeps failing at row 1547. The file has 5000 records. Error message just says 'Import failed'. File size is 2.3MB.",
+      "status": "open",
+      "priority": "medium",
+      "category": "Technical",
+      "customer_id": "CUST-9900",
+      "customer_name": "DataMigration LLC",
+      "created_at": "2024-01-15T14:00:00Z"
+    },
+    {
+      "ticket_id": "TKT-020",
+      "title": "Notification emails going to spam",
+      "content": "All notification emails from your platform are going to my spam folder in Gmail. I've marked them as not spam but they keep going there.",
+      "status": "open",
+      "priority": "low",
+      "category": "Technical",
+      "customer_id": "CUST-0011",
+      "customer_name": "Chris Martinez",
+      "created_at": "2024-01-14T13:20:00Z"
+    }
+  ],
+  "knowledge_base": [
+    {
+      "article_id": "KB-001",
+      "title": "How to Reset Your Password",
+      "content": "To reset your password: 1) Click 'Forgot Password' on the login page. 2) Enter your email address. 3) Check your inbox for the reset link (also check spam). 4) Click the link and enter your new password. 5) Password must be at least 8 characters with one number and one special character. If you don't receive the email within 5 minutes, contact support.",
+      "category": "Authentication",
+      "tags": ["password", "login", "reset", "account"]
+    },
+    {
+      "article_id": "KB-002",
+      "title": "Understanding Your Bill",
+      "content": "Your monthly bill includes: Base subscription fee, additional user seats (if applicable), overage charges for API calls beyond your plan limit, and any add-on features. Bills are generated on the 1st of each month for the previous month's usage. You can view itemized bills in Settings > Billing > Invoice History. For questions about charges, contact billing@company.com.",
+      "category": "Billing",
+      "tags": ["billing", "invoice", "charges", "payment"]
+    },
+    {
+      "article_id": "KB-003",
+      "title": "Setting Up Two-Factor Authentication",
+      "content": "Enable 2FA for enhanced security: 1) Go to Settings > Security. 2) Click 'Enable 2FA'. 3) Choose authenticator app (Google Authenticator, Authy) or hardware key (YubiKey, WebAuthn). 4) Scan the QR code with your authenticator app. 5) Enter the 6-digit code to verify. 6) Save your backup codes securely. 2FA is required for Enterprise accounts.",
+      "category": "Security",
+      "tags": ["2fa", "security", "authentication", "yubikey"]
+    },
+    {
+      "article_id": "KB-004",
+      "title": "API Rate Limits Explained",
+      "content": "Rate limits vary by plan: Free (100/hour), Pro (1,000/hour), Enterprise (10,000/hour). Limits reset at the top of each hour. When you hit the limit, you'll receive a 429 error. Best practices: implement exponential backoff, cache responses, batch requests where possible. Enterprise customers can request limit increases by contacting their account manager.",
+      "category": "Technical",
+      "tags": ["api", "rate limit", "429", "throttling"]
+    },
+    {
+      "article_id": "KB-005",
+      "title": "Exporting Your Data",
+      "content": "To export your data: 1) Go to Settings > Data Management. 2) Click 'Export Data'. 3) Choose format (JSON, CSV, or XML). 4) Select which data to include. 5) Click 'Generate Export'. Large exports may take several minutes. You'll receive an email with a download link when ready. Links expire after 7 days. GDPR data requests should be submitted through our compliance portal.",
+      "category": "How-To",
+      "tags": ["export", "data", "backup", "gdpr"]
+    },
+    {
+      "article_id": "KB-006",
+      "title": "Webhook Configuration Guide",
+      "content": "Configure webhooks to receive real-time notifications: 1) Go to Settings > Integrations > Webhooks. 2) Click 'Add Webhook'. 3) Enter your endpoint URL (must be HTTPS). 4) Select events to subscribe to. 5) Add optional headers for authentication. 6) Test the webhook using the 'Send Test' button. Webhooks timeout after 30 seconds. Failed deliveries are retried 3 times with exponential backoff.",
+      "category": "Technical",
+      "tags": ["webhook", "integration", "api", "events"]
+    },
+    {
+      "article_id": "KB-007",
+      "title": "Managing Team Permissions",
+      "content": "Permission levels: Viewer (read-only), Editor (create/edit content), Admin (manage users, settings), Owner (full access including billing). To change permissions: 1) Go to Settings > Team. 2) Find the user. 3) Click the role dropdown. 4) Select new role. Changes take effect immediately. Note: Editors cannot delete content created by Admins. Custom roles available on Enterprise plans.",
+      "category": "Administration",
+      "tags": ["permissions", "team", "roles", "access"]
+    },
+    {
+      "article_id": "KB-008",
+      "title": "SSO Setup with SAML 2.0",
+      "content": "Enterprise SSO setup: 1) Go to Settings > Security > SSO. 2) Download our SP metadata or manually enter: Entity ID, ACS URL, Certificate. 3) Configure your IdP (Okta, Azure AD, OneLogin) with our details. 4) Upload IdP metadata or enter: SSO URL, Entity ID, Certificate. 5) Test connection. 6) Enable 'Require SSO' to enforce for all users. Allow 24-48 hours for certificate propagation.",
+      "category": "Security",
+      "tags": ["sso", "saml", "okta", "enterprise"]
+    },
+    {
+      "article_id": "KB-009",
+      "title": "Troubleshooting Slow Performance",
+      "content": "If experiencing slow load times: 1) Check our status page for outages. 2) Clear browser cache and cookies. 3) Try incognito mode. 4) Disable browser extensions. 5) Check your internet connection. 6) If you have large datasets (>10k records), consider archiving old data. 7) Contact support with: browser version, time of slowness, what actions are slow. We may need to optimize your account's database indexes.",
+      "category": "Troubleshooting",
+      "tags": ["performance", "slow", "loading", "troubleshoot"]
+    },
+    {
+      "article_id": "KB-010",
+      "title": "CSV Import Format Requirements",
+      "content": "CSV import requirements: UTF-8 encoding, comma-separated (not semicolon), first row must be headers, max file size 10MB, max 10,000 rows per import. Required columns depend on data type. Dates must be ISO 8601 format (YYYY-MM-DD). Numbers should not include currency symbols. Text fields support up to 10,000 characters. Download our template from Settings > Import > Download Template.",
+      "category": "How-To",
+      "tags": ["import", "csv", "data", "upload"]
+    },
+    {
+      "article_id": "KB-011",
+      "title": "Mobile App Troubleshooting",
+      "content": "Common mobile app issues: Crashes on startup - try reinstalling or updating to latest version. Login issues - ensure you're using the same credentials as web. Sync problems - pull down to refresh or check internet connection. Notifications not working - check device notification settings. Battery drain - disable background refresh in app settings. Report persistent issues with device model, OS version, and app version.",
+      "category": "Troubleshooting",
+      "tags": ["mobile", "app", "ios", "android"]
+    },
+    {
+      "article_id": "KB-012",
+      "title": "Account Cancellation Policy",
+      "content": "To cancel your account: 1) Go to Settings > Account > Cancel Subscription. 2) Select cancellation reason. 3) Confirm cancellation. Your account remains active until the end of the current billing period. Data is retained for 30 days after cancellation, then permanently deleted. To reactivate within 30 days, log in and click 'Reactivate'. Refunds are not provided for partial months. Annual plans - contact support for prorated refunds.",
+      "category": "Account",
+      "tags": ["cancel", "subscription", "delete", "refund"]
+    },
+    {
+      "article_id": "KB-013",
+      "title": "Integrations Marketplace",
+      "content": "Connect with 100+ integrations: CRM (Salesforce, HubSpot), Communication (Slack, Teams), Storage (Google Drive, Dropbox), Automation (Zapier, Make). To install: 1) Go to Settings > Integrations. 2) Browse or search for integration. 3) Click 'Install'. 4) Authorize the connection. 5) Configure sync settings. Native integrations sync in real-time. Zapier integrations may have delays based on your Zapier plan.",
+      "category": "Integrations",
+      "tags": ["integrations", "salesforce", "slack", "zapier"]
+    },
+    {
+      "article_id": "KB-014",
+      "title": "GDPR Compliance and Data Rights",
+      "content": "We are GDPR compliant. Your rights: Access - request a copy of your data. Rectification - correct inaccurate data. Erasure - request deletion ('right to be forgotten'). Portability - receive data in machine-readable format. To exercise rights: submit request through Settings > Privacy > Data Request. We respond within 30 days. Enterprise customers have a dedicated DPA (Data Processing Agreement) available upon request.",
+      "category": "Compliance",
+      "tags": ["gdpr", "privacy", "data", "compliance"]
+    },
+    {
+      "article_id": "KB-015",
+      "title": "Email Deliverability Best Practices",
+      "content": "If emails go to spam: 1) Add noreply@company.com to contacts. 2) Mark our emails as 'Not Spam'. 3) Create a filter to always deliver to inbox. 4) Whitelist our sending domains: company.com, mail.company.com. 5) Check if your IT department blocks external emails. Our emails are authenticated with SPF, DKIM, and DMARC. Enterprise customers can use custom sending domains for better deliverability.",
+      "category": "Technical",
+      "tags": ["email", "spam", "notifications", "deliverability"]
+    }
+  ]
+}
