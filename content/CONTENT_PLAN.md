@@ -98,12 +98,20 @@ tutorial-folder/
 │                       #   - Extension ideas
 │                       #   - Resources
 │
-└── implementation.py   # Complete working code:
-                        #   - Weaviate connection
-                        #   - Schema creation
-                        #   - Data loading
-                        #   - Agent implementation
-                        #   - Test examples
+├── implementation.py   # Complete working code:
+│                       #   - Weaviate connection
+│                       #   - Schema creation
+│                       #   - Data loading
+│                       #   - Agent implementation
+│                       #   - Test examples
+│
+└── BLOG_DRAFT.md       # Agency-ready blog draft with:
+                        #   - Resource links table
+                        #   - Step-by-step tutorial format
+                        #   - Code snippets with explanations
+                        #   - Example outputs
+                        #   - Troubleshooting section
+                        #   - Extension ideas
 ```
 
 ---
@@ -158,3 +166,53 @@ All 20 tutorials have been created with:
 ### Phase 4: Advanced Tutorials (2 tutorials) - COMPLETE
 - [x] 04-smart-filters
 - [x] 14-property-search
+
+### Phase 5: Blog Drafts (20 tutorials) - COMPLETE
+All tutorials now have BLOG_DRAFT.md files ready for agency use.
+
+---
+
+## Blog Draft Links
+
+| # | Tutorial | Blog Draft | Pattern |
+|---|----------|------------|---------|
+| 01 | product-search-router | [BLOG_DRAFT.md](./ecommerce/01-product-search-router/BLOG_DRAFT.md) | Router Agent |
+| 02 | product-comparison | [BLOG_DRAFT.md](./ecommerce/02-product-comparison/BLOG_DRAFT.md) | Sequential Agent |
+| 03 | product-qa | [BLOG_DRAFT.md](./ecommerce/03-product-qa/BLOG_DRAFT.md) | Naive RAG |
+| 04 | smart-filters | [BLOG_DRAFT.md](./ecommerce/04-smart-filters/BLOG_DRAFT.md) | Hierarchical RAG |
+| 05 | ticket-routing | [BLOG_DRAFT.md](./support/05-ticket-routing/BLOG_DRAFT.md) | Query Agent |
+| 06 | kb-search | [BLOG_DRAFT.md](./support/06-kb-search/BLOG_DRAFT.md) | Naive RAG |
+| 07 | context-agent | [BLOG_DRAFT.md](./support/07-context-agent/BLOG_DRAFT.md) | Memory Agent |
+| 08 | medical-faq | [BLOG_DRAFT.md](./healthcare/08-medical-faq/BLOG_DRAFT.md) | Naive RAG |
+| 09 | symptom-triage | [BLOG_DRAFT.md](./healthcare/09-symptom-triage/BLOG_DRAFT.md) | Sequential Agent |
+| 10 | job-matcher | [BLOG_DRAFT.md](./recruiting/10-job-matcher/BLOG_DRAFT.md) | Router Agent |
+| 11 | recruiter-assistant | [BLOG_DRAFT.md](./recruiting/11-recruiter-assistant/BLOG_DRAFT.md) | Sequential Agent |
+| 12 | case-search | [BLOG_DRAFT.md](./legal/12-case-search/BLOG_DRAFT.md) | Naive RAG |
+| 13 | contract-analysis | [BLOG_DRAFT.md](./legal/13-contract-analysis/BLOG_DRAFT.md) | Sequential Agent |
+| 14 | property-search | [BLOG_DRAFT.md](./realestate/14-property-search/BLOG_DRAFT.md) | Hierarchical RAG |
+| 15 | buyer-preferences | [BLOG_DRAFT.md](./realestate/15-buyer-preferences/BLOG_DRAFT.md) | Memory Agent |
+| 16 | movie-recommender | [BLOG_DRAFT.md](./entertainment/16-movie-recommender/BLOG_DRAFT.md) | Elysia Framework |
+| 17 | watch-history | [BLOG_DRAFT.md](./entertainment/17-watch-history/BLOG_DRAFT.md) | Memory Agent |
+| 18 | movie-lookup | [BLOG_DRAFT.md](./entertainment/18-movie-lookup/BLOG_DRAFT.md) | Query Agent |
+| 19 | docs-search | [BLOG_DRAFT.md](./devtools/19-docs-search/BLOG_DRAFT.md) | Router Agent |
+| 20 | multi-repo-agent | [BLOG_DRAFT.md](./devtools/20-multi-repo-agent/BLOG_DRAFT.md) | Elysia Framework |
+
+---
+
+## Blog Draft Format
+
+Each BLOG_DRAFT.md follows a consistent structure for agency use:
+
+1. **Title & Hook** - Compelling headline and 1-2 sentence value proposition
+2. **Metadata** - Pattern type, difficulty level, estimated time
+3. **Useful Resources** - Table of relevant Weaviate docs and blog posts
+4. **Learning Objectives** - 4-5 bullet points of outcomes
+5. **Prerequisites** - Required tools and knowledge
+6. **The Problem** - Real-world scenario motivation
+7. **Architecture** - Mermaid diagram with explanation
+8. **Step-by-Step Implementation** - 5-7 code blocks with explanations
+9. **Example Output** - Sample queries and responses
+10. **Common Issues** - 2-3 troubleshooting scenarios
+11. **Extending This Example** - Enhancement ideas
+12. **Conclusion** - Summary and next tutorial link
+13. **Resources** - Links to implementation and docs
