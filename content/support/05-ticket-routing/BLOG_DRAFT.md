@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Query Agent Docs](https://weaviate.io/developers/agents/query-agent) | Official Query Agent documentation |
+| [Weaviate Agents](https://weaviate.io/developers/agents) | Overview of Weaviate's agentic services |
+| [Multi-Collection Search](https://weaviate.io/developers/weaviate/search) | Searching across collections |
+| [Weaviate Cloud Console](https://console.weaviate.cloud/) | Manage your Weaviate cluster |
+
+---
+
 ## What You'll Learn
 
 - How to use Weaviate's built-in Query Agent

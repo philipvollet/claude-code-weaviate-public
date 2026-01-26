@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate for Memory](https://weaviate.io/blog/what-is-agentic-rag) | Using vector DB for agent memory |
+| [Building AI Agents](https://weaviate.io/blog/ai-agents) | Agent architecture patterns |
+| [Filtering by User](https://weaviate.io/developers/weaviate/search/filters) | User-specific data retrieval |
+| [Personalization Patterns](https://weaviate.io/blog/vector-search-use-cases) | Building personalized experiences |
+
+---
+
 ## What You'll Learn
 
 - Storing and retrieving customer memories in Weaviate

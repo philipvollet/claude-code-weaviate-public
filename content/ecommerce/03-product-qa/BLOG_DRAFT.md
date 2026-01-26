@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate RAG Guide](https://weaviate.io/developers/weaviate/starter-guides/generative) | Official guide to Retrieval Augmented Generation |
+| [Hybrid Search Explained](https://weaviate.io/blog/hybrid-search-explained) | Understanding hybrid search for better retrieval |
+| [Generative Search](https://weaviate.io/developers/weaviate/search/generative) | RAG with Weaviate's generative module |
+| [DSPy Documentation](https://dspy.ai/) | Structured LLM outputs |
+
+---
+
 ## What You'll Learn
 
 - The fundamentals of Retrieval-Augmented Generation (RAG)

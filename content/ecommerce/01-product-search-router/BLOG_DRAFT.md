@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate Hybrid Search](https://weaviate.io/developers/weaviate/search/hybrid) | Combining semantic and keyword search |
+| [Building AI Agents](https://weaviate.io/blog/ai-agents) | Comprehensive guide to AI agent architectures |
+| [DSPy Signatures](https://dspy.ai/) | Structured LLM outputs for tool selection |
+| [Weaviate Python Client](https://weaviate.io/developers/weaviate/client-libraries/python) | Official Python client documentation |
+
+---
+
 ## What You'll Learn
 
 - How to build a Router Agent that selects tools based on user intent

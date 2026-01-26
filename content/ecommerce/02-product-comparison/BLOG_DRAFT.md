@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate Agentic RAG](https://weaviate.io/blog/what-is-agentic-rag) | Understanding multi-step agentic patterns |
+| [Building AI Agents](https://weaviate.io/blog/ai-agents) | Comprehensive guide to AI agent architectures |
+| [Hybrid Search Guide](https://weaviate.io/developers/weaviate/search/hybrid) | Semantic + keyword search |
+| [DSPy ChainOfThought](https://dspy.ai/) | Multi-step reasoning with DSPy |
+
+---
+
 ## What You'll Learn
 
 - How Sequential Agents differ from Router Agents

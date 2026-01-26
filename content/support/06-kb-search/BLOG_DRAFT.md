@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate RAG Guide](https://weaviate.io/developers/weaviate/starter-guides/generative) | Official RAG starter guide |
+| [Hybrid Search](https://weaviate.io/developers/weaviate/search/hybrid) | Combining semantic and keyword search |
+| [Knowledge Base Use Cases](https://weaviate.io/blog/vector-search-use-cases) | Real-world vector search applications |
+| [DSPy Signatures](https://dspy.ai/) | Structured LLM responses |
+
+---
+
 ## What You'll Learn
 
 - Building a customer-facing Q&A system

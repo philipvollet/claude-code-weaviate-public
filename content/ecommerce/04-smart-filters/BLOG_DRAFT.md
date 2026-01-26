@@ -6,6 +6,17 @@
 
 ---
 
+## Useful Resources
+
+| Resource | Description |
+|----------|-------------|
+| [Weaviate Filtering](https://weaviate.io/developers/weaviate/search/filters) | Complete guide to filter operations |
+| [Agentic RAG Patterns](https://weaviate.io/blog/what-is-agentic-rag) | Understanding hierarchical retrieval |
+| [Hybrid Search + Filters](https://weaviate.io/developers/weaviate/search/hybrid) | Combining semantic search with filters |
+| [Pydantic with LLMs](https://dspy.ai/) | Structured output parsing |
+
+---
+
 ## What You'll Learn
 
 - Converting natural language to structured filters
