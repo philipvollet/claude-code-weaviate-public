@@ -9,6 +9,7 @@
 - [Project Overview](#project-overview)
 - [7 Agentic Patterns](#7-agentic-patterns)
 - [20 Tutorials by Domain](#20-tutorials-by-domain)
+- [Operations Guides](#operations-guides-5-tutorials)
 - [Useful Resources](#useful-resources)
 - [Getting Started](#getting-started)
 
@@ -16,7 +17,7 @@
 
 ## Project Overview
 
-This repository contains **20 complete tutorials** demonstrating how to build AI agents using Weaviate as the vector database backend. Each tutorial includes:
+This repository contains **25 complete tutorials** demonstrating how to build AI agents using Weaviate as the vector database backend, plus 5 Weaviate operations guides. Each tutorial includes:
 
 | File | Purpose |
 |------|---------|
@@ -144,6 +145,25 @@ Documentation search and multi-repository knowledge aggregation.
 
 ---
 
+## Operations Guides (5 tutorials)
+Best practices for running Weaviate in production: multi-tenancy, memory optimization, performance tuning, and monitoring.
+
+| # | Tutorial | Topic | Difficulty | Links |
+|---|----------|-------|------------|-------|
+| 21 | Multi-Tenancy Setup | Configure tenant isolation for SaaS apps | Beginner | [README](content/operations/21-multi-tenancy-setup/README.md) · [Code](content/operations/21-multi-tenancy-setup/implementation.py) · [Blog](content/operations/21-multi-tenancy-setup/BLOG_DRAFT.md) |
+| 22 | Multi-Tenancy Assessment | Decision framework: when to use MT | Beginner | [README](content/operations/22-multi-tenancy-assessment/README.md) · [Code](content/operations/22-multi-tenancy-assessment/implementation.py) · [Blog](content/operations/22-multi-tenancy-assessment/BLOG_DRAFT.md) |
+| 23 | Memory Management | Quantization (PQ/BQ/SQ) & optimization | Intermediate | [README](content/operations/23-memory-management/README.md) · [Code](content/operations/23-memory-management/implementation.py) · [Blog](content/operations/23-memory-management/BLOG_DRAFT.md) |
+| 24 | Performance Tuning | HNSW parameters & query optimization | Intermediate | [README](content/operations/24-performance-tuning/README.md) · [Code](content/operations/24-performance-tuning/implementation.py) · [Blog](content/operations/24-performance-tuning/BLOG_DRAFT.md) |
+| 25 | Monitoring & Health | Health checks, metrics, alerting | Beginner | [README](content/operations/25-monitoring-health/README.md) · [Code](content/operations/25-monitoring-health/implementation.py) · [Blog](content/operations/25-monitoring-health/BLOG_DRAFT.md) |
+
+**Key topics covered:**
+- Tenant states (ACTIVE, INACTIVE, OFFLOADED)
+- Vector quantization for memory reduction (up to 90% savings)
+- HNSW tuning: ef, efConstruction, maxConnections
+- Prometheus metrics and alerting
+
+---
+
 ## Useful Resources
 
 ### Weaviate Documentation
@@ -256,7 +276,7 @@ claude-code-weaviate/
 │   ├── 06_elysia_example.py
 │   └── 07_memory_agent.py
 │
-└── content/                    # 20 tutorials
+└── content/                    # 25 tutorials
     ├── CONTENT_PLAN.md         # Master content plan
     ├── BLOG_TEMPLATE.md        # Blog format guide
     ├── ecommerce/              # 4 tutorials + data.json
@@ -266,7 +286,8 @@ claude-code-weaviate/
     ├── legal/                  # 2 tutorials + data.json
     ├── realestate/             # 2 tutorials + data.json
     ├── entertainment/          # 3 tutorials + data.json
-    └── devtools/               # 2 tutorials + data.json
+    ├── devtools/               # 2 tutorials + data.json
+    └── operations/             # 5 operations guides
 ```
 
 ---

@@ -1,7 +1,7 @@
 # Claude Code with Weaviate - Content Plan
 
 ## Overview
-**20 tutorials and blog posts** covering how to build AI agents with Claude Code and Weaviate vector database.
+**25 tutorials and blog posts** covering how to build AI agents with Claude Code and Weaviate vector database, plus Weaviate operations guides.
 
 ---
 
@@ -50,15 +50,22 @@ content/
 │   ├── 17-watch-history/              # Memory Agent
 │   └── 18-movie-lookup/               # Query Agent
 │
-└── devtools/
-    ├── data.json                      # 20 documentation entries
-    ├── 19-docs-search/                # Router Agent
-    └── 20-multi-repo-agent/           # Elysia Framework
+├── devtools/
+│   ├── data.json                      # 20 documentation entries
+│   ├── 19-docs-search/                # Router Agent
+│   └── 20-multi-repo-agent/           # Elysia Framework
+│
+└── operations/                        # Weaviate operations guides
+    ├── 21-multi-tenancy-setup/        # Multi-tenancy configuration
+    ├── 22-multi-tenancy-assessment/   # When to use multi-tenancy
+    ├── 23-memory-management/          # Memory optimization
+    ├── 24-performance-tuning/         # HNSW tuning & query optimization
+    └── 25-monitoring-health/          # Health checks & observability
 ```
 
 ---
 
-## 20 Tutorials Overview
+## 25 Tutorials Overview
 
 | # | Project | Tutorial | Pattern | Difficulty |
 |---|---------|----------|---------|------------|
@@ -82,6 +89,11 @@ content/
 | 18 | entertainment | Quick Movie Lookup | Query Agent | Beginner |
 | 19 | devtools | Documentation Search Agent | Router Agent | Beginner |
 | 20 | devtools | Multi-Repo Knowledge Agent | Elysia Framework | Intermediate |
+| 21 | operations | Multi-Tenancy Setup | Operations Guide | Beginner |
+| 22 | operations | Multi-Tenancy Assessment | Operations Guide | Beginner |
+| 23 | operations | Memory Management | Operations Guide | Intermediate |
+| 24 | operations | Performance Tuning | Operations Guide | Intermediate |
+| 25 | operations | Monitoring & Health | Operations Guide | Beginner |
 
 ---
 
@@ -170,6 +182,13 @@ All 20 tutorials have been created with:
 ### Phase 5: Blog Drafts (20 tutorials) - COMPLETE
 All tutorials now have BLOG_DRAFT.md files ready for agency use.
 
+### Phase 6: Operations Guides (5 tutorials) - COMPLETE
+- [x] 21-multi-tenancy-setup
+- [x] 22-multi-tenancy-assessment
+- [x] 23-memory-management
+- [x] 24-performance-tuning
+- [x] 25-monitoring-health
+
 ---
 
 ## Blog Draft Links
@@ -196,6 +215,11 @@ All tutorials now have BLOG_DRAFT.md files ready for agency use.
 | 18 | movie-lookup | [BLOG_DRAFT.md](./entertainment/18-movie-lookup/BLOG_DRAFT.md) | Query Agent |
 | 19 | docs-search | [BLOG_DRAFT.md](./devtools/19-docs-search/BLOG_DRAFT.md) | Router Agent |
 | 20 | multi-repo-agent | [BLOG_DRAFT.md](./devtools/20-multi-repo-agent/BLOG_DRAFT.md) | Elysia Framework |
+| 21 | multi-tenancy-setup | [BLOG_DRAFT.md](./operations/21-multi-tenancy-setup/BLOG_DRAFT.md) | Operations Guide |
+| 22 | multi-tenancy-assessment | [BLOG_DRAFT.md](./operations/22-multi-tenancy-assessment/BLOG_DRAFT.md) | Operations Guide |
+| 23 | memory-management | [BLOG_DRAFT.md](./operations/23-memory-management/BLOG_DRAFT.md) | Operations Guide |
+| 24 | performance-tuning | [BLOG_DRAFT.md](./operations/24-performance-tuning/BLOG_DRAFT.md) | Operations Guide |
+| 25 | monitoring-health | [BLOG_DRAFT.md](./operations/25-monitoring-health/BLOG_DRAFT.md) | Operations Guide |
 
 ---
 
