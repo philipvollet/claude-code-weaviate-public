@@ -1,6 +1,6 @@
 # Claude Code with Weaviate - Project Briefing
 
-> Complete guide to 20 production-ready tutorials for building AI agents with Weaviate vector database.
+> Complete guide to 25 production-ready tutorials for building AI agents with Weaviate vector database.
 
 ---
 
@@ -43,7 +43,7 @@ This repository contains **25 complete tutorials** demonstrating how to build AI
 
 ---
 
-## 20 Tutorials by Domain
+## 20 Agentic Tutorials by Domain
 
 ### E-Commerce (4 tutorials)
 Build intelligent shopping assistants with product search, comparison, and filtering.
@@ -183,6 +183,16 @@ Best practices for running Weaviate in production: multi-tenancy, memory optimiz
 |----------|-------------|------|
 | **Query Agent** | Built-in natural language query service | [weaviate.io/developers/agents/query-agent](https://weaviate.io/developers/agents/query-agent) |
 | **Agents Overview** | All Weaviate agentic services | [weaviate.io/developers/agents](https://weaviate.io/developers/agents) |
+
+### Weaviate Operations (for tutorials 21-25)
+
+| Resource | Description | Link |
+|----------|-------------|------|
+| **Multi-Tenancy** | Tenant isolation and configuration | [weaviate.io/developers/weaviate/manage-data/multi-tenancy](https://weaviate.io/developers/weaviate/manage-data/multi-tenancy) |
+| **Vector Index Config** | HNSW tuning and performance | [weaviate.io/developers/weaviate/config-refs/schema/vector-index](https://weaviate.io/developers/weaviate/config-refs/schema/vector-index) |
+| **Compression (PQ/BQ/SQ)** | Memory optimization with quantization | [weaviate.io/developers/weaviate/configuration/compression](https://weaviate.io/developers/weaviate/configuration/compression) |
+| **Monitoring** | Prometheus metrics and observability | [weaviate.io/developers/weaviate/configuration/monitoring](https://weaviate.io/developers/weaviate/configuration/monitoring) |
+| **Best Practices** | Production deployment recommendations | [weaviate.io/developers/weaviate/best-practices](https://weaviate.io/developers/weaviate/best-practices) |
 
 ### Weaviate Blog Posts
 

@@ -48,14 +48,14 @@ python examples/03_naive_rag.py
 ```
 ├── docs/agentic_workflows_guide.md   # Comprehensive guide with diagrams
 ├── examples/                          # Runnable Python examples (7 patterns)
-├── content/                           # Tutorial content (20 tutorials, 8 domains)
+├── content/                           # Tutorial content (25 tutorials, 9 domains)
 ├── data/                              # Sample data
 └── agentic_architectures.ipynb        # Interactive notebook
 ```
 
 ## Tutorial Content
 
-The `content/` folder contains 20 ready-to-use tutorials across 8 domains:
+The `content/` folder contains 25 ready-to-use tutorials across 9 domains:
 
 | Domain | Tutorials | Description |
 |--------|-----------|-------------|
@@ -67,11 +67,13 @@ The `content/` folder contains 20 ready-to-use tutorials across 8 domains:
 | [realestate](content/realestate/) | 2 | Property search, buyer preferences |
 | [entertainment](content/entertainment/) | 3 | Movie recommender, watch history, lookup |
 | [devtools](content/devtools/) | 2 | Docs search, multi-repo agent |
+| [operations](content/operations/) | 5 | Multi-tenancy, memory management, performance, monitoring |
 
 Each tutorial includes:
 - `README.md` - Tutorial article with explanations
 - `implementation.py` - Working Python code
-- `data.json` - Synthetic data (at domain level)
+- `BLOG_DRAFT.md` - Agency-ready blog post
+- `data.json` - Synthetic data (at domain level, not for operations)
 
 ## Using with Claude Code
 
@@ -81,6 +83,11 @@ This repo includes `CLAUDE.md` for optimal Claude Code integration.
 - "Run the naive RAG example and explain the output"
 - "Add error handling to the router agent"
 - "Create a custom memory pattern for user preferences"
+
+## Documentation
+
+- **[BRIEFING.md](BRIEFING.md)** - Complete project briefing with all tutorial links and resources
+- **[CONTENT_PLAN.md](content/CONTENT_PLAN.md)** - Master content plan with completion status
 
 ## Resources
 

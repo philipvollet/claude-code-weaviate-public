@@ -145,9 +145,10 @@ tutorial-folder/
 
 ## Completion Status
 
-All 20 tutorials have been created with:
+All 25 tutorials have been created with:
 - [x] 8 project folders with synthetic data JSON files
-- [x] 20 tutorial subfolders each containing README.md and implementation.py
+- [x] 20 agentic tutorial subfolders each containing README.md and implementation.py
+- [x] 5 operations guide subfolders for infrastructure topics
 
 ### Phase 1: Setup - COMPLETE
 - [x] Create folder structure (8 project folders + 20 tutorial subfolders)

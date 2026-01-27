@@ -26,16 +26,17 @@
 │
 ├── data/                  # Sample data for examples
 │
-├── content/               # Tutorial content (20 tutorials across 8 domains)
+├── content/               # Tutorial content (25 tutorials across 9 domains)
 │   ├── CONTENT_PLAN.md    # Master content plan
 │   ├── ecommerce/         # E-commerce product catalog (4 tutorials)
 │   ├── support/           # Customer support tickets (3 tutorials)
-│   ├── healthcare/        # Medical knowledge base (3 tutorials)
+│   ├── healthcare/        # Medical knowledge base (2 tutorials)
 │   ├── recruiting/        # Job & candidate matching (2 tutorials)
 │   ├── legal/             # Legal document analysis (2 tutorials)
 │   ├── realestate/        # Property listings (2 tutorials)
-│   ├── entertainment/     # Media recommendations (2 tutorials)
-│   └── devtools/          # Developer documentation (2 tutorials)
+│   ├── entertainment/     # Media recommendations (3 tutorials)
+│   ├── devtools/          # Developer documentation (2 tutorials)
+│   └── operations/        # Weaviate operations guides (5 tutorials)
 │
 └── agentic_architectures.ipynb  # Interactive notebook
 ```
@@ -62,22 +63,24 @@ WEAVIATE_URL=...        # Weaviate Cloud cluster URL
 WEAVIATE_API_KEY=...    # Weaviate API key
 ```
 
-## Content Tutorials (20 Total)
-The `content/` folder contains 20 tutorials organized by domain, each with:
+## Content Tutorials (25 Total)
+The `content/` folder contains 25 tutorials organized by domain, each with:
 - `README.md` - Tutorial article with explanations
 - `implementation.py` - Working Python code
-- `data.json` - Synthetic data (at domain level)
+- `BLOG_DRAFT.md` - Agency-ready blog post
+- `data.json` - Synthetic data (at domain level, not for operations)
 
 | Domain | Tutorials | Data Records |
 |--------|-----------|--------------|
-| ecommerce | 01-04 | 20 products |
-| support | 05-07 | 20 tickets |
+| ecommerce | 01-04 | 25 products |
+| support | 05-07 | 20 tickets + 15 KB articles |
 | healthcare | 08-09 | 20 articles |
-| recruiting | 10-11 | 20 jobs + 20 candidates |
+| recruiting | 10-11 | 15 jobs + 15 candidates |
 | legal | 12-13 | 20 documents |
 | realestate | 14-15 | 20 properties |
-| entertainment | 16-18 | 20 media items |
+| entertainment | 16-18 | 25 media items |
 | devtools | 19-20 | 20 docs |
+| operations | 21-25 | N/A (infrastructure guides) |
 
 ## Common Tasks
 - **Run example**: `python examples/01_router_agent.py`
